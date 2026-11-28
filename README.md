@@ -1,3 +1,22 @@
+---
+name: Setlist-Tool
+bereich: Privat
+art: Browser-Tool
+zweck: Zeigt Setlists und Songtexte mit Akkorden offline auf dem iPad, gepflegt am Laptop
+status: fertig
+ausloeser: [von Hand]
+einsatz:
+  - 'iPad: https://andreasnickel.github.io/setlist-tool/ als App auf dem Home-Bildschirm'
+  - 'Laptop: python -m http.server 8000 im Projektordner'
+voraussetzungen:
+  - Songs und Setlists als .setlist.json-Export (liegen nicht im Repo)
+getestet: [iPad Safari]
+suchworte: [Setlist, Songtexte, Akkorde, Auftritt, Bühne, iPad, Word-Import]
+stolperfallen:
+  - Die Home-Bildschirm-App hat einen eigenen Speicher, getrennt von Safari
+  - Änderungen am iPad danach exportieren, sonst fehlen sie am Laptop
+  - Neue Dateien der App in sw.js (Liste DATEIEN) eintragen
+---
 # Setlist-Tool
 
 Setlist- und Songtext-Anzeige für Auftritte – auf dem iPad, offline.
